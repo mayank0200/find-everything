@@ -1,0 +1,210 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =====================================================================
+ * LIGHT THEME (Default — Luxury Minimal: #111111 / #FFFFFF / #FF3038 / #F5F5F5)
+ * Inspiration: Uber, Nothing, Apple
+ * ===================================================================== */
+:root,
+html[data-theme="light"] {
+  --brand: #FF3038;
+  --brand-dark: #E02028;
+  --brand-fg: #FFFFFF;
+  --brand-soft: #FFF1F2;
+  --brand-border: #FFC7CA;
+  --ink: #111111;
+  --ink-muted: #666666;
+  --surface: #FFFFFF;
+  --surface-subtle: #F5F5F5;
+  --surface-border: #E5E5E5;
+}
+
+/* =====================================================================
+ * DARK THEME (Optional Toggle — Obsidian #0A0A0C + Electric Red #FF3038)
+ * ===================================================================== */
+html[data-theme="dark"] {
+  --brand: #FF3038;
+  --brand-dark: #E02028;
+  --brand-fg: #FFFFFF;
+  --brand-soft: rgba(255, 48, 56, 0.14);
+  --brand-border: rgba(255, 48, 56, 0.36);
+  --ink: #F5F5F7;
+  --ink-muted: #A1A1AA;
+  --surface: #121216;
+  --surface-subtle: #1A1A20;
+  --surface-border: #27272E;
+}
+
+html,
+body {
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+html[data-theme="light"],
+html[data-theme="light"] body,
+html:not([data-theme="dark"]),
+html:not([data-theme="dark"]) body {
+  background-color: #FFFFFF;
+  color: #111111;
+  color-scheme: light;
+}
+
+html[data-theme="dark"],
+html[data-theme="dark"] body {
+  background-color: #0A0A0C;
+  color: #F5F5F7;
+  color-scheme: dark;
+}
+
+/* Dark-mode surface overrides */
+html[data-theme="dark"] .bg-white {
+  background-color: #121216 !important;
+}
+html[data-theme="dark"] .bg-white\/95 {
+  background-color: rgba(18, 18, 22, 0.94) !important;
+}
+html[data-theme="dark"] .bg-white\/85,
+html[data-theme="dark"] .bg-white\/80 {
+  background-color: rgba(18, 18, 22, 0.72) !important;
+}
+html[data-theme="dark"] .bg-ink {
+  background-color: #1C1C22 !important;
+  border-color: #34343D;
+}
+html[data-theme="dark"] .hover\:bg-white:hover {
+  background-color: #1E1E24 !important;
+}
+html[data-theme="dark"] .hover\:bg-surface-subtle:hover {
+  background-color: #23232A !important;
+}
+html[data-theme="dark"] .hover\:text-ink:hover {
+  color: #FFFFFF !important;
+}
+html[data-theme="dark"] .hover\:border-ink:hover {
+  border-color: #FFFFFF !important;
+}
+html[data-theme="dark"] input:not([aria-label="Search Jaipur"]),
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+  background-color: #141418 !important;
+  color: #F5F5F7 !important;
+  border-color: #2E2E36 !important;
+}
+html[data-theme="dark"] input[aria-label="Search Jaipur"] {
+  background-color: transparent !important;
+  color: #F5F5F7 !important;
+}
+html[data-theme="dark"] .bg-green-50 {
+  background-color: rgba(22, 163, 74, 0.18) !important;
+}
+html[data-theme="dark"] .shadow-soft {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
+}
+html[data-theme="dark"] .shadow-card {
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
+}
+html[data-theme="dark"] .shadow-float {
+  box-shadow: 0 20px 52px rgba(0, 0, 0, 0.7);
+}
+
+/* Light theme crisp defaults */
+html[data-theme="light"] .bg-ink,
+html:not([data-theme="dark"]) .bg-ink {
+  background-color: #111111;
+}
+html[data-theme="light"] input[aria-label="Search Jaipur"],
+html:not([data-theme="dark"]) input[aria-label="Search Jaipur"] {
+  background-color: transparent;
+  color: #111111;
+}
+
+/* Entry & Split surface helpers */
+.fe-entry-bg {
+  background-color: #FFFFFF;
+}
+html[data-theme="dark"] .fe-entry-bg {
+  background-color: #0A0A0C;
+}
+.fe-split-right {
+  background-color: #FFFFFF;
+  border-color: #E5E5E5;
+}
+html[data-theme="dark"] .fe-split-right {
+  background-color: #0B0B0E;
+  border-color: #27272E;
+}
+
+/* Crisp Electric Red CTA contrast */
+.bg-brand,
+.bg-brand-dark {
+  color: #FFFFFF !important;
+}
+.bg-brand .text-brand {
+  color: #FFFFFF !important;
+}
+.bg-brand .bg-white {
+  background-color: #FFFFFF !important;
+  color: #FF3038 !important;
+}
+.shadow-red {
+  box-shadow: 0 8px 24px rgba(255, 48, 56, 0.28) !important;
+}
+
+/* Form accent controls */
+input[type="checkbox"],
+input[type="range"] {
+  accent-color: #FF3038;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #f3f3f3 25%, #e7e7e7 50%, #f3f3f3 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+html[data-theme="dark"] .skeleton {
+  background: linear-gradient(90deg, #18181D 25%, #24242C 50%, #18181D 75%);
+  background-size: 200% 100%;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.leaflet-container {
+  font-family: inherit;
+  border-radius: 18px;
+  z-index: 1;
+}
+
+.fe-map-pin {
+  background: #FF3038;
+  color: #FFFFFF;
+  border: 2.5px solid #FFFFFF;
+  border-radius: 9999px;
+  box-shadow: 0 6px 18px rgba(255, 48, 56, 0.42);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+}

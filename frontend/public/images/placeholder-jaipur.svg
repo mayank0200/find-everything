@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#FFF1F2"/>
+  <path d="M0 390 Q200 320 400 370 T800 350 L800 500 L0 500 Z" fill="#FECDD3"/>
+  <path d="M220 390 L220 220 L270 180 L320 220 L320 390 Z" fill="#E31B23" opacity="0.16"/>
+  <path d="M310 390 L310 175 L400 120 L490 175 L490 390 Z" fill="#E31B23" opacity="0.24"/>
+  <path d="M480 390 L480 220 L530 180 L580 220 L580 390 Z" fill="#E31B23" opacity="0.16"/>
+  <circle cx="400" cy="240" r="34" fill="#FFFFFF"/>
+  <path d="M400 218 C389 218 380 227 380 238 C380 253 400 268 400 268 C400 268 420 253 420 238 C420 227 411 218 400 218 Z" fill="#E31B23"/>
+  <text x="400" y="452" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#B91018">Find Everything · Jaipur</text>
+</svg>
